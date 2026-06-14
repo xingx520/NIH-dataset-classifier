@@ -1,0 +1,11 @@
+# 模型文件（这些不要上传到 GitHub）
+*.pt
+*.safetensors
+*.pth
+*.h5
+*.pkl
+
+# 其他缓存/配置文件
+.vscode/
+__pycache__/
+instance/

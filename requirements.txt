@@ -1,0 +1,7 @@
+flask
+flask-sqlalchemy
+werkzeug
+pillow
+timm
+torch
+torchvision

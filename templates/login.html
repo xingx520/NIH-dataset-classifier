@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>系统登录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", system-ui, sans-serif;
+        }
+
+        body {
+            background: url("/static/images/x-ray.png") no-repeat center center fixed;
+            background-size: cover;
+            background-color: rgba(240, 244, 248, 0.85);
+            background-blend-mode: overlay;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .login-box {
+            background: rgba(255, 255, 255, 0.94);
+            width: 100%;
+            max-width: 420px;
+            padding: 40px 32px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .login-box h2 {
+            text-align: center;
+            color: #1a202c;
+            margin-bottom: 30px;
+            font-size: 22px;
+        }
+
+        .input-item {
+            margin-bottom: 20px;
+        }
+
+        .input-item input {
+            width: 100%;
+            height: 46px;
+            padding: 0 16px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: border 0.2s;
+            outline: none;
+        }
+
+        .input-item input:focus {
+            border-color: #3182ce;
+        }
+
+        .btn-login {
+            width: 100%;
+            height: 46px;
+            background-color: #3182ce;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-login:hover {
+            background-color: #2b6cb0;
+            box-shadow: 0 4px 8px rgba(49, 130, 206, 0.25);
+        }
+
+        .link-text {
+            text-align: center;
+            margin-top: 24px;
+            font-size: 14px;
+            color: #718096;
+        }
+
+        .link-text a {
+            color: #3182ce;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>医学X光智能诊断系统</h2>
+        <form method="post">
+            <div class="input-item">
+                <input type="text" name="username" placeholder="请输入用户名" required>
+            </div>
+            <div class="input-item">
+                <input type="password" name="password" placeholder="请输入密码" required>
+            </div>
+            <button class="btn-login" type="submit">登 录</button>
+        </form>
+        <div class="link-text">
+            还没有账号？<a href="/register">立即注册</a>
+        </div>
+    </div>
+</body>
+</html>
